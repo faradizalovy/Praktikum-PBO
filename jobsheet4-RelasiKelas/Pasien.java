@@ -1,10 +1,11 @@
 import java.time.LocalDate;//Mengimpor class LocalDate dari package java.time. LocalDate digunakan untuk menyimpan data tanggal konsultasi.
 import java.util.ArrayList;//Mengimpor class ArrayList dari package java.util. ArrayList digunakan untuk menyimpan banyak objek Konsultasi dalam satu daftar.
+//menyimpan lebih dari satu data konsultasi
 
 public class Pasien {//Mendeklarasikan class bernama Pasien. Keyword public berarti class dapat diakses dari class lain.
     private String noRekamMedis;//Mendeklarasikan atribut noRekamMedis bertipe String untuk menyimpan nomor rekam medis pasien. private membatasi akses langsung dari luar class.
     private String nama;//atribut nama bertipe String untuk menyimpan nama pasien.
-    private ArrayList<Konsultasi> riwayatKonsultasi;//atribut riwayatKonsultasi berupa ArrayList yang digunakan untuk menyimpan banyak objek Konsultasi. 
+    private ArrayList<Konsultasi> riwayatKonsultasi;//atribut riwayatKonsultasi berupa ArrayList yang digunakan untuk menyimpan riwayat Konsultasi. 
     // <Konsultasi> menunjukkan bahwa daftar tersebut hanya menyimpan objek bertipe Konsultasi.
 
     public Pasien(String noRekamMedis, String nama) {//Mendeklarasikan constructor Pasien dengan parameter noRekamMedis dan nama. 
@@ -12,7 +13,8 @@ public class Pasien {//Mendeklarasikan class bernama Pasien. Keyword public bera
         this.noRekamMedis = noRekamMedis;//Mengisi atribut noRekamMedis milik objek dengan nilai dari parameter noRekamMedis. this.noRekamMedis menunjukkan atribut milik objek, 
         //sedangkan noRekamMedis merupakan parameter.
         this.nama = nama;//atribut nama milik objek dengan nilai dari parameter nama. Keyword this digunakan untuk membedakan atribut dengan parameter yang memiliki nama sama.
-        this.riwayatKonsultasi = new ArrayList<Konsultasi>(); //Membuat ArrayList baru untuk menyimpan objek-objek Konsultasi, kemudian memasukkannya ke atribut riwayatKonsultasi. new digunakan untuk membuat objek baru.
+        this.riwayatKonsultasi = new ArrayList<Konsultasi>(); //Membuat ArrayList baru untuk menyimpan objek-objek Konsultasi, 
+        //kemudian memasukkannya ke atribut riwayatKonsultasi. new digunakan untuk membuat objek baru.
     }
     public String getNoRekamMedis() {//Mendeklarasikan method getter getNoRekamMedis(). get digunakan untuk mengambil atau membaca nilai atribut. Method ini digunakan untuk mengambil nomor rekam medis dan mengembalikan nilai bertipe String.
         return noRekamMedis;//Mengembalikan nilai atribut noRekamMedis kepada bagian program yang memanggil getNoRekamMedis().
@@ -26,6 +28,7 @@ public class Pasien {//Mendeklarasikan class bernama Pasien. Keyword public bera
     public void setNama(String nama) {//method setter setNama(). set digunakan untuk mengubah nilai atribut nama. Parameter nama bertipe String, sedangkan void berarti tidak ada nilai yang dikembalikan.
         this.nama = nama;//Mengubah nilai atribut nama milik objek menggunakan nilai dari parameter nama.
     }
+    //Method
     public void tambahKonsultasi(//method tambahKonsultasi() yang digunakan untuk menambahkan data konsultasi baru ke dalam riwayat pasien. void berarti method ini tidak mengembalikan nilai.
         LocalDate tanggal, Pegawai dokter, Pegawai perawat) {//Mendefinisikan tiga parameter yang dibutuhkan method, yaitu tanggal bertipe LocalDate, serta dokter dan perawat bertipe Pegawai. Ketiga data tersebut digunakan untuk membuat satu data konsultasi.
         Konsultasi konsultasi = new Konsultasi();//Membuat objek baru dari class Konsultasi dan menyimpannya dalam variabel konsultasi. new Konsultasi() digunakan untuk membuat objek konsultasi baru.

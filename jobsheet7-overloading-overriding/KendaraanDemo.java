@@ -1,4 +1,3 @@
-
 public class KendaraanDemo {
     public static void main(String[] args) {
         // Membuat objek mobil dengan constructor berparameter

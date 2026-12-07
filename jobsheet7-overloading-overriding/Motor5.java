@@ -15,7 +15,6 @@ public class Motor5 extends Kendaraan5 {
 
     // Method overriding
     public String getInfo() {
-        return super.getInfo()
-                + "\nJenis Motor    : " + jenisMotor;
+        return super.getInfo() + "\nJenis Motor    : " + jenisMotor;
     }
 }

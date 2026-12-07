@@ -14,4 +14,4 @@ public class Dosen5 extends Pegawai5 {
 
         return info;
     }
-}
+}c

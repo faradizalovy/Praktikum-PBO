@@ -15,7 +15,6 @@ public class Mobil5 extends Kendaraan5 {
 
     // Method overriding
     public String getInfo() {
-        return super.getInfo()
-                + "\nJumlah Pintu   : " + jumlahPintu;
+        return super.getInfo() + "\nJumlah Pintu   : " + jumlahPintu;
     }
 }

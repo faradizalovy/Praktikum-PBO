@@ -5,7 +5,7 @@ public class Konsultasi {//Mendeklarasikan class bernama Konsultasi. Keyword pub
     private Pegawai dokter;//atribut dokter dengan tipe Pegawai. Artinya, data dokter disimpan sebagai objek dari class Pegawai. Atribut ini menunjukkan adanya relasi antara class Konsultasi dengan class Pegawai.
     private Pegawai perawat;//atribut perawat dengan tipe Pegawai. Artinya, data perawat juga disimpan sebagai objek dari class Pegawai.
 
-    public LocalDate getTanggal() {//ethod getter bernama getTanggal(). get digunakan untuk method yang berfungsi mengambil atau membaca nilai suatu atribut. getTanggal berarti mengambil nilai atribut tanggal. Method ini mengembalikan nilai bertipe LocalDate
+    public LocalDate getTanggal() {//method getter bernama getTanggal(). get digunakan untuk method yang berfungsi mengambil atau membaca nilai suatu atribut. getTanggal berarti mengambil nilai atribut tanggal. Method ini mengembalikan nilai bertipe LocalDate
         return tanggal;//Mengembalikan nilai atribut tanggal kepada bagian program yang memanggil method getTanggal(). Keyword return digunakan untuk mengembalikan hasil dari method.
     }
     public void setTanggal(LocalDate tanggal) {//method setter bernama setTanggal(). set digunakan untuk method yang berfungsi memberikan atau mengubah nilai atribut. setTanggal berarti mengatur atau mengubah nilai tanggal. void berarti method tidak mengembalikan nilai.

@@ -1,12 +1,12 @@
 public class MobilDemo {
     public static void main(String[] args) {
 
-        Mobil mobil1 = new Mobil();
+        MobilAbstract mobil1 = new MobilAbstract();
         mobil1.merk = "Toyota";
         mobil1.warna = "Hitam";
         mobil1.jumlahPintu = 4;
 
-        Mobil mobil2 = new Mobil();
+        MobilAbstract mobil2 = new MobilAbstract();
         mobil2.merk = "Honda";
         mobil2.warna = "Putih";
         mobil2.jumlahPintu = 4;

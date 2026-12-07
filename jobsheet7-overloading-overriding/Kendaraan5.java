@@ -1,4 +1,3 @@
-
 public class Kendaraan5 {
     protected String merek;
     protected int kecepatan;
